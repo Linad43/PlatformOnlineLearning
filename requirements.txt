@@ -24,6 +24,7 @@ djangorestframework-stubs==3.18.1
 djangorestframework_simplejwt==5.5.1
 drf-spectacular==0.30.0
 drf-yasg==1.21.18
+gunicorn==27.0.1
 idna==3.20
 importlib_resources==7.1.0
 include==0.2.2

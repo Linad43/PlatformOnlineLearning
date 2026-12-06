@@ -1,3 +1,29 @@
-.idea
-.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
+
+# Environment variables
 .env
+.env.*
+
+# Django
+*.log
+db.sqlite3
+media/
+
+# Tests and coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Celery
+celerybeat-schedule
